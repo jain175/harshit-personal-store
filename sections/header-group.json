@@ -85,12 +85,31 @@
       "settings": {
         "include_margins": true
       }
+    },
+    "1782718443f64de935": {
+      "type": "apps",
+      "blocks": {
+        "comet_otp_login_prod_otp_login_9G4iV6": {
+          "type": "shopify://apps/comet-otp-login-prod/blocks/otp_login/019adedc-7a34-739e-8726-9e15bf8b3a09",
+          "settings": {
+            "product": "",
+            "colour": "#ff0000"
+          }
+        }
+      },
+      "block_order": [
+        "comet_otp_login_prod_otp_login_9G4iV6"
+      ],
+      "settings": {
+        "include_margins": true
+      }
     }
   },
   "order": [
     "announcement-bar",
     "header",
     "1782459424988f9138",
-    "17827145567cb34c04"
+    "17827145567cb34c04",
+    "1782718443f64de935"
   ]
 }
