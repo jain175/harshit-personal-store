@@ -1,0 +1,96 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "name": "t:sections.header.name",
+  "type": "header",
+  "sections": {
+    "announcement-bar": {
+      "type": "announcement-bar",
+      "blocks": {
+        "announcement-bar-0": {
+          "type": "announcement",
+          "settings": {
+            "text": "Welcome to our store",
+            "text_alignment": "center",
+            "color_scheme": "background-1",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "announcement-bar-0"
+      ],
+      "disabled": true,
+      "settings": {}
+    },
+    "header": {
+      "type": "header",
+      "custom_css": [
+        ".header__heading-link .h2 {font-size: 16px;}"
+      ],
+      "settings": {
+        "logo_position": "middle-center",
+        "menu": "main-menu",
+        "menu_type_desktop": "dropdown",
+        "sticky_header_type": "always",
+        "show_line_separator": true,
+        "color_scheme": "inverse",
+        "enable_country_selector": false,
+        "enable_language_selector": false,
+        "mobile_logo_position": "center",
+        "margin_bottom": 0,
+        "padding_top": 8,
+        "padding_bottom": 8
+      }
+    },
+    "1782459424988f9138": {
+      "type": "apps",
+      "blocks": {
+        "comet_otp_login_prod_otp_login_XJj8J7": {
+          "type": "shopify://apps/comet-otp-login-prod/blocks/otp_login/019adedc-7a34-739e-8726-9e15bf8b3a09",
+          "settings": {
+            "product": "",
+            "colour": "#ff0000"
+          }
+        }
+      },
+      "block_order": [
+        "comet_otp_login_prod_otp_login_XJj8J7"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "17827145567cb34c04": {
+      "type": "apps",
+      "blocks": {
+        "comet_otp_login_prod_otp_login_8knczn": {
+          "type": "shopify://apps/comet-otp-login-prod/blocks/otp_login/019adedc-7a34-739e-8726-9e15bf8b3a09",
+          "settings": {
+            "product": "",
+            "colour": "#ff0000"
+          }
+        }
+      },
+      "block_order": [
+        "comet_otp_login_prod_otp_login_8knczn"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    }
+  },
+  "order": [
+    "announcement-bar",
+    "header",
+    "1782459424988f9138",
+    "17827145567cb34c04"
+  ]
+}
