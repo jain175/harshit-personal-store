@@ -151,8 +151,8 @@
     },
     "content_for_index": [],
     "blocks": {
-      "15534219795454390446": {
-        "type": "shopify://apps/ai-variant-builder/blocks/build-option-hider/01a2bd6e-d3c4-7770-9bd6-a06ab9a4477e",
+      "8440813043264776698": {
+        "type": "shopify://apps/ai-variant-builder/blocks/build-option-hider/01a2bdbe-590e-76d3-bf5e-97f666005804",
         "disabled": false,
         "settings": {}
       }
