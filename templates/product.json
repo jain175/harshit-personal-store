@@ -55,6 +55,13 @@
           "settings": {
             "share_label": "Share"
           }
+        },
+        "ai_variant_builder_variant_builder_qzNMAW": {
+          "type": "shopify://apps/ai-variant-builder/blocks/variant-builder/01a2bdbe-590e-76d3-bf5e-97f666005804",
+          "settings": {
+            "product": "{{product}}",
+            "button_label": "Add to cart"
+          }
         }
       },
       "block_order": [
@@ -65,7 +72,8 @@
         "price",
         "buy_buttons",
         "description",
-        "share"
+        "share",
+        "ai_variant_builder_variant_builder_qzNMAW"
       ],
       "settings": {
         "enable_sticky_info": true,
